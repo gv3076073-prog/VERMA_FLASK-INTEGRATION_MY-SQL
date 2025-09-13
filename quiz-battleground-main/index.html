@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Battle Ground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+
+  <!-- Start Page -->
+  <div id="startPage" role="dialog" aria-modal="true" aria-labelledby="startTitle">
+    <h2 id="startTitle">Enter The Battlefield</h2>
+    <input
+      type="text"
+      id="playerIdInput"
+      placeholder="Enter your Player ID"
+      aria-label="Player ID"
+      autocomplete="off"
+      maxlength="20"
+    />
+    <button id="enterBtn" disabled aria-disabled="true">Enter The Battlefield</button>
+  </div>
+
+  
+
+ 
+  <div class="container" id="quizContainer" role="main" aria-live="polite" style="display:none;">
+    <h1>Quiz Battle Ground</h1>
+    <div id="quiz" aria-atomic="true">
+      <div class="question-number" id="questionNumber"></div>
+      <div class="question-text" id="questionText"></div>
+      <ul class="options" id="optionsList"></ul>
+      <div class="buttons">
+        <button id="prevBtn" aria-label="Previous question">Previous</button>
+        <button id="clearBtn" aria-label="Clear selection">Clear</button>
+        <button id="nextBtn" aria-label="Next question">Next</button>
+      </div>
+    </div>
+    <div id="result" class="result" style="display:none;"></div>
+  </div>
+    <script src="script.js"> </script>
+</body>
+</html>
